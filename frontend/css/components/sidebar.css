@@ -1,0 +1,74 @@
+.workspace {
+  display: grid;
+  grid-template-columns: 265px minmax(0, 1fr);
+  min-height: 100dvh;
+}
+aside {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  padding: 26px 19px 16px;
+  background: var(--soft);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+aside .brand {
+  margin-left: 12px;
+}
+aside > .primary {
+  margin: 23px 0 15px;
+}
+aside button:not(.primary) {
+  justify-content: flex-start;
+  padding: 11px 13px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+aside button small {
+  margin-left: auto;
+}
+.caption {
+  margin: 18px 0 0 13px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--weak);
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.tags {
+  overflow: auto;
+}
+.tags p {
+  padding: 10px 14px;
+}
+.tags .row button:first-child {
+  flex: 1;
+}
+footer {
+  border-top: 1px solid var(--line);
+  margin-top: auto;
+  padding-top: 12px;
+}
+footer button:first-child {
+  min-width: 0;
+  flex: 1;
+}
+footer span,
+footer small {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.avatar {
+  background: #dfd9fe;
+  color: #473b74;
+  justify-content: center;
+  width: 39px;
+  height: 39px;
+  object-fit: cover;
+  border-radius: 50%;
+  flex: none;
+}

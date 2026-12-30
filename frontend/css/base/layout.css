@@ -1,0 +1,50 @@
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: clamp(27px, 3vw, 38px);
+  line-height: 1.25;
+  letter-spacing: -1.5px;
+}
+p,
+small,
+.center,
+.meta {
+  color: var(--weak);
+}
+a {
+  color: var(--link);
+  font-weight: 650;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.row,
+footer,
+header,
+.brand,
+.avatar,
+.search,
+.switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.row,
+footer {
+  justify-content: space-between;
+}
+.wrap {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+.center {
+  text-align: center;
+}
+.mobile {
+  display: none;
+}

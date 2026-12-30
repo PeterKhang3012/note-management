@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  font:
+    15px/1.55 'Segoe UI',
+    Arial,
+    sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  border-radius: 12px;
+}

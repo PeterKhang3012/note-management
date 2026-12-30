@@ -1,0 +1,50 @@
+.desk {
+  padding: 30px clamp(20px, 4vw, 74px);
+  min-width: 0;
+}
+.search {
+  padding: 0 14px;
+  border-radius: 14px;
+  background: var(--soft);
+  width: min(610px, 80%);
+  color: var(--weak);
+  min-width: 0;
+}
+.search input {
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  padding-left: 5px;
+  font-size: 16px;
+}
+.ai {
+  color: var(--link);
+  background: var(--active);
+  white-space: nowrap;
+  padding: 12px 18px;
+}
+.banner {
+  margin-top: 22px;
+  background: #fff0c7;
+  color: #694a14;
+  padding: 7px 17px;
+  border-radius: 13px;
+  font-size: 14px;
+}
+.banner button {
+  color: inherit;
+  text-decoration: underline;
+}
+.heading {
+  margin: 34px 0 25px;
+}
+.switch {
+  padding: 4px;
+  gap: 0;
+  border-radius: 15px;
+  background: var(--soft);
+}
+.switch .active {
+  background: var(--bg);
+  box-shadow: 0 1px 5px #17362417;
+}

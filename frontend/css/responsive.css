@@ -1,0 +1,59 @@
+@media (max-width: 900px) {
+  .workspace,
+  .auth {
+    display: block;
+  }
+  .poster {
+    display: none;
+  }
+  .mobile {
+    display: flex;
+  }
+  .entry {
+    min-height: 100dvh;
+    padding: 25px;
+  }
+  .entry .brand {
+    margin-bottom: 24px;
+  }
+  aside {
+    display: none;
+  }
+  aside.visible {
+    display: flex;
+    position: fixed;
+    left: 0;
+    width: min(320px, 91vw);
+    z-index: 5;
+    box-shadow: 0 0 0 100vw #15292055;
+  }
+  .desk {
+    padding: 18px 16px 100px;
+  }
+  .floating {
+    position: fixed;
+    right: 20px;
+    bottom: 22px;
+    border-radius: 50%;
+    width: 56px;
+    height: 56px;
+    box-shadow: 0 4px 12px #1125;
+  }
+  .ai {
+    padding: 10px;
+  }
+  .heading h1 {
+    font-size: 25px;
+  }
+  .search {
+    padding: 0 7px;
+  }
+  dialog {
+    padding: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

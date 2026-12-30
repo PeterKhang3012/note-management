@@ -1,0 +1,16 @@
+#toast {
+  position: fixed;
+  inset: auto 50% 24px auto;
+  transform: translateX(50%);
+  width: max-content;
+  max-width: 90vw;
+  padding: 13px 20px;
+  background: #183e35;
+  color: white;
+  border-radius: 14px;
+  z-index: 30;
+}
+#toast {
+  margin: 0;
+  border: 0;
+}

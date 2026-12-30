@@ -1,0 +1,22 @@
+dialog {
+  background: var(--bg);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 23px;
+  padding: 24px;
+  width: min(92vw, 465px);
+  max-height: 92dvh;
+  box-shadow: 0 20px 80px #15292024;
+  overflow-wrap: anywhere;
+}
+dialog::backdrop {
+  background: #132d2666;
+  backdrop-filter: blur(3px);
+}
+dialog > .row:first-child {
+  margin-bottom: 14px;
+}
+dialog pre {
+  white-space: pre-wrap;
+  font: inherit;
+}

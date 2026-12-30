@@ -1,0 +1,23 @@
+:root {
+  --bg: #fffefa;
+  --ink: #1d302d;
+  --weak: #586660;
+  --line: #dfe5df;
+  --soft: #f3f5f0;
+  --green: #155847;
+  --active: #dcefe3;
+  --link: #12624d;
+  --size: 17px;
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  --bg: #19231f;
+  --ink: #f2f7ef;
+  --weak: #bbcbc0;
+  --line: #44554c;
+  --soft: #223029;
+  --green: #17674f;
+  --active: #304e42;
+  --link: #a2eacb;
+  color-scheme: dark;
+}

@@ -1,0 +1,38 @@
+button,
+.upload {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  min-height: 42px;
+  min-width: 42px;
+  padding: 9px;
+  font-weight: 600;
+  transition:
+    background 0.16s,
+    transform 0.16s;
+}
+button:hover,
+.upload:hover,
+.active {
+  background: var(--active);
+  color: var(--link);
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+.primary {
+  background: var(--green);
+  color: white;
+  min-height: 49px;
+  padding: 12px 21px;
+}
+.primary:hover {
+  background: #0c4436;
+  color: white;
+  transform: translateY(-1px);
+}
