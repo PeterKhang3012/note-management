@@ -1,0 +1,31 @@
+# Local configuration and private keys
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# SQLite databases and transaction files
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite*-wal
+*.sqlite*-shm
+*.sqlite*-journal
+
+# Runtime logs and test output
+*.log
+/coverage/
+/test-results/
+/playwright-report/
+
+# Local editor and OS files
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini

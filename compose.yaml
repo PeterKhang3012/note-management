@@ -1,0 +1,49 @@
+services:
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:${WEB_PORT:?Configure .env}:80"
+    environment:
+      APP_URL: ${APP_URL:?Configure .env}
+      DB_PATH: ${DB_PATH:?Configure .env}
+      MAIL_API_URL: ${MAIL_API_URL:?Configure .env}
+      MAIL_FROM_ADDRESS: ${MAIL_FROM_ADDRESS:?Configure .env}
+      OLLAMA_URL: ${OLLAMA_URL:?Configure .env}
+      MODEL: ${MODEL:?Configure .env}
+    volumes:
+      - data:/var/www/data
+    depends_on: [mail, live]
+    healthcheck:
+      test: ["CMD", "php", "-r", "exit(trim((string)file_get_contents('http://127.0.0.1/health.php')) === 'ok' ? 0 : 1);"]
+      interval: 5s
+      timeout: 3s
+      retries: 6
+  mail:
+    image: axllent/mailpit:v1.27
+    ports:
+      - "127.0.0.1:${MAIL_PORT:?Configure .env}:8025"
+  live:
+    build: .
+    user: www-data
+    command: php backend/live.php
+    environment:
+      DB_PATH: ${DB_PATH:?Configure .env}
+    volumes:
+      - data:/var/www/data
+  ollama:
+    image: ollama/ollama:latest
+    profiles: [ai]
+    volumes:
+      - models:/root/.ollama
+  model:
+    image: ollama/ollama:latest
+    profiles: [ai]
+    depends_on: [ollama]
+    environment:
+      OLLAMA_HOST: ${OLLAMA_URL:?Configure .env}
+      MODEL: ${MODEL:?Configure .env}
+    entrypoint: ["/bin/sh","-c"]
+    command: ['until ollama list; do sleep 2; done; ollama pull "$$MODEL"']
+volumes:
+  data:
+  models:
